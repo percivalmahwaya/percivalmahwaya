@@ -43,9 +43,9 @@ Still learning: Docker, Terraform and Kubernetes. No public proof yet.
 Updated by a workflow. The workflow fails if a source returns nothing.
 
 <!-- latest:start -->
-FPL Decision Engine scoreboard, gameweek 13: model error (MAE) 0.949 against 1.127 and 1.199 for the two baselines. Lower is better. It loses on high-return players: 4.992 against 4.891 and 4.949. Only 10 gameweeks are scored.
+FPL Decision Engine scoreboard, gameweek 14: model error (MAE) 1.043 against 1.221 and 1.272 for the two baselines. Lower is better. It loses on high-return players: 5.300 against 5.072 and 5.117. Only 11 gameweeks are scored.
 
-FPL pipeline: the last completed run succeeded on 2026-12-06 07:41 UTC.
+FPL pipeline: the last completed run succeeded on 2026-12-07 13:38 UTC.
 
 Recent commits:
 
@@ -55,7 +55,7 @@ Recent commits:
 - 2026-10-10 [percivalmahwaya.github.io](https://github.com/percivalmahwaya/percivalmahwaya.github.io/commit/d2a9b54d2919474ae64fa8874e348b29468439d6): add bcaChessHub, Progeny FPL engine, OSP Scout, and chess economics research ...
 - 2026-10-01 [bcachesshub](https://github.com/percivalmahwaya/bcaChessHub/commit/be4d8a94088a04c52f74f037bfac1bd9339e9d11): require 2FA for administrator accounts, fix stale pending-list items
 
-<sub>Refreshed 2026-12-06 14:30 UTC by tools/refresh.py.</sub>
+<sub>Refreshed 2026-12-07 17:13 UTC by tools/refresh.py.</sub>
 <!-- latest:end -->
 
 <p align="center">
