@@ -45,7 +45,7 @@ Updated by a workflow. The workflow fails if a source returns nothing.
 <!-- latest:start -->
 FPL Decision Engine scoreboard, gameweek 18: model error (MAE) 1.084 against 1.222 and 1.283 for the two baselines. Lower is better. It loses on high-return players: 5.475 against 5.039 and 5.102. Only 15 gameweeks are scored.
 
-FPL pipeline: the last completed run succeeded on 2027-01-01 07:02 UTC.
+FPL pipeline: the last completed run succeeded on 2027-01-02 06:33 UTC.
 
 Recent commits:
 
@@ -55,7 +55,7 @@ Recent commits:
 - 2026-10-10 [percivalmahwaya.github.io](https://github.com/percivalmahwaya/percivalmahwaya.github.io/commit/d2a9b54d2919474ae64fa8874e348b29468439d6): add bcaChessHub, Progeny FPL engine, OSP Scout, and chess economics research ...
 - 2026-10-01 [bcachesshub](https://github.com/percivalmahwaya/bcaChessHub/commit/be4d8a94088a04c52f74f037bfac1bd9339e9d11): require 2FA for administrator accounts, fix stale pending-list items
 
-<sub>Refreshed 2027-01-01 13:46 UTC by tools/refresh.py.</sub>
+<sub>Refreshed 2027-01-02 12:23 UTC by tools/refresh.py.</sub>
 <!-- latest:end -->
 
 <p align="center">
